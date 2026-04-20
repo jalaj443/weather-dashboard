@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WeatherNow — Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">⛅</span>
+        <span class="logo-text">WeatherNow</span>
+      </div>
+      <div class="search-bar">
+        <input type="text" id="cityInput" placeholder="Search city..." autocomplete="off" />
+        <button id="searchBtn" onclick="searchWeather()">Search</button>
+      </div>
+    </header>
+
+    <!-- ERROR MESSAGE -->
+    <div class="error-msg" id="errorMsg">❌ City not found. Please check the spelling and try again.</div>
+
+    <!-- LOADING -->
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Fetching weather data...</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="mainContent">
+
+      <!-- CURRENT WEATHER CARD -->
+      <section class="current-card">
+        <div class="current-left">
+          <div class="city-name" id="cityName">New Delhi</div>
+          <div class="country" id="country">India</div>
+          <div class="weather-desc" id="weatherDesc">Clear Sky</div>
+          <div class="temp-big" id="tempBig">28°</div>
+          <div class="feels-like">Feels like <span id="feelsLike">31°C</span></div>
+        </div>
+        <div class="current-right">
+          <div class="weather-icon" id="weatherIcon">☀️</div>
+          <div class="date-time" id="dateTime"></div>
+        </div>
+      </section>
+
+      <!-- STATS ROW -->
+      <section class="stats-row">
+        <div class="stat-card">
+          <div class="stat-icon">💧</div>
+          <div class="stat-value" id="humidity">72%</div>
+          <div class="stat-label">Humidity</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">💨</div>
+          <div class="stat-value" id="windSpeed">12 km/h</div>
+          <div class="stat-label">Wind Speed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">👁️</div>
+          <div class="stat-value" id="visibility">10 km</div>
+          <div class="stat-label">Visibility</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-value" id="pressure">1012 hPa</div>
+          <div class="stat-label">Pressure</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">☀️</div>
+          <div class="stat-value" id="sunrise">06:12 AM</div>
+          <div class="stat-label">Sunrise</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🌙</div>
+          <div class="stat-value" id="sunset">06:48 PM</div>
+          <div class="stat-label">Sunset</div>
+        </div>
+      </section>
+
+      <!-- 5-DAY FORECAST -->
+      <section class="forecast-section">
+        <h2 class="section-title">5-Day Forecast</h2>
+        <div class="forecast-row" id="forecastRow">
+          <!-- Filled by JS -->
+        </div>
+      </section>
+
+      <!-- TEMP RANGE BAR -->
+      <section class="temp-range-section">
+        <h2 class="section-title">Today's Temperature Range</h2>
+        <div class="temp-range-card">
+          <div class="range-labels">
+            <span id="tempMin">--°C</span>
+            <span>Min → Max</span>
+            <span id="tempMax">--°C</span>
+          </div>
+          <div class="range-bar-bg">
+            <div class="range-bar-fill" id="rangeBarFill"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      Data provided by <a href="https://openweathermap.org" target="_blank">OpenWeatherMap</a> · Built with ❤️ using HTML, CSS & JS
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
