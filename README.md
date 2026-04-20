@@ -84,14 +84,6 @@ Free tier allows **60 calls/minute** — more than enough for personal use.
 
 ---
 
-## 📸 Screenshots
-
-| Desktop | Mobile |
-|--------|--------|
-| ![Desktop](screenshot.png) | Works on mobile too! |
-
----
-
 ## 🤝 Contributing
 
 Pull requests are welcome! Feel free to:
