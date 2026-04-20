@@ -1,0 +1,28 @@
+# ⛅ WeatherNow — Live Weather Dashboard
+
+> Real-time weather app built with HTML, CSS & JavaScript using the OpenWeatherMap API.
+
+## Features
+- Search any city in the world
+- Shows temperature, humidity, wind speed, visibility & pressure
+- Sunrise & sunset times
+- 5-day weather forecast
+- Animated dark UI with glassmorphism cards
+- Fully responsive on mobile
+
+## Tech Stack
+- HTML5, CSS3, JavaScript (Vanilla)
+- OpenWeatherMap API (free)
+
+## How to Run
+1. Clone the repo: `git clone https://github.com/jalaj443/weather-dashboard.git`
+2. Get a free API key from openweathermap.org
+3. Open `app.js` and replace `YOUR_API_KEY_HERE` with your key
+4. Open `index.html` in your browser or use Live Server in VS Code
+
+## Project Structure
+weather-dashboard/
+├── index.html
+├── style.css
+├── app.js
+└── README.md

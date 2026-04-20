@@ -111,8 +111,8 @@ MIT License — free to use and modify.
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- GitHub: [@jalaj443](https://github.com/jalaj443)
++
 
 ---
 
